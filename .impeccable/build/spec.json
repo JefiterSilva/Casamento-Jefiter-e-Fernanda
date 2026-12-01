@@ -1,0 +1,513 @@
+{
+  "tool": "comp-spec",
+  "version": 1,
+  "createdAt": "2026-11-24T13:10:54.773Z",
+  "comp": ".impeccable/mocks/hero-comp-01.jpg",
+  "warnings": [
+    "region floral-paper: \"bleed\": true set in the regions file (the clipped-artwork refusal is overridden: the page crops it there)"
+  ],
+  "uncoveredInkCells": [],
+  "compSize": {
+    "width": 720,
+    "height": 1280
+  },
+  "aspect": 0.5625,
+  "orientation": "portrait",
+  "palette": [
+    {
+      "hex": "#eee7db",
+      "coverage": 0.763
+    },
+    {
+      "hex": "#cdbea6",
+      "coverage": 0.1746
+    },
+    {
+      "hex": "#a99570",
+      "coverage": 0.0493
+    },
+    {
+      "hex": "#786440",
+      "coverage": 0.0069
+    },
+    {
+      "hex": "#0e100a",
+      "coverage": 0.0062
+    }
+  ],
+  "bands": [
+    {
+      "y": 0.3553,
+      "strength": 0.5213
+    },
+    {
+      "y": 0.4342,
+      "strength": 0.2819
+    },
+    {
+      "y": 0.5219,
+      "strength": 0.4407
+    },
+    {
+      "y": 0.5789,
+      "strength": 0.3438
+    },
+    {
+      "y": 0.6184,
+      "strength": 0.2635
+    },
+    {
+      "y": 0.6447,
+      "strength": 0.2414
+    },
+    {
+      "y": 0.6711,
+      "strength": 0.2826
+    }
+  ],
+  "regions": [
+    {
+      "id": "floral-paper",
+      "kind": "image",
+      "note": "Warm ivory paper background with photorealistic white calla lilies, gypsophila and fine muted-gold corner rays",
+      "grid": null,
+      "bleed": true,
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "px": {
+        "x": 0,
+        "y": 0,
+        "w": 720,
+        "h": 1280
+      },
+      "aspect": 0.5625,
+      "palette": [
+        {
+          "hex": "#eee7db",
+          "coverage": 0.763
+        },
+        {
+          "hex": "#cdbea6",
+          "coverage": 0.1746
+        },
+        {
+          "hex": "#a99570",
+          "coverage": 0.0493
+        },
+        {
+          "hex": "#786440",
+          "coverage": 0.0069
+        },
+        {
+          "hex": "#0e100a",
+          "coverage": 0.0062
+        }
+      ],
+      "detail": {
+        "energy": 18.2649
+      },
+      "medium": "raster",
+      "plate": "assets/plates/floral-paper.png",
+      "text": null
+    },
+    {
+      "id": "welcome",
+      "kind": "text",
+      "note": "Centered welcome sentence in dark green readable serif",
+      "grid": null,
+      "box": {
+        "x": 0.1736,
+        "y": 0.3375,
+        "w": 0.6528,
+        "h": 0.0281
+      },
+      "px": {
+        "x": 125,
+        "y": 432,
+        "w": 470,
+        "h": 36
+      },
+      "aspect": 13.0556,
+      "palette": [
+        {
+          "hex": "#f1eae1",
+          "coverage": 0.8412
+        },
+        {
+          "hex": "#bebeb2",
+          "coverage": 0.0496
+        },
+        {
+          "hex": "#0e0e0a",
+          "coverage": 0.048
+        },
+        {
+          "hex": "#353529",
+          "coverage": 0.032
+        },
+        {
+          "hex": "#707066",
+          "coverage": 0.0293
+        }
+      ],
+      "detail": {
+        "energy": 71.5393
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 35,
+          "capHeightPx": 18.7,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.5351,
+          "advTall": 0.4682,
+          "advX": 0.5485,
+          "gap": 0.0803,
+          "xRatio": 0.6496,
+          "stemW": 0.1374,
+          "contrast": 1.4581,
+          "serif": 1.9103,
+          "densTall": 0.4237,
+          "densX": 0.4743,
+          "weight": 0.4237
+        },
+        "widthClass": "condensed",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "couple-names",
+      "kind": "text",
+      "note": "Large centered Jefiter & Fernanda in expressive dark green calligraphy",
+      "grid": null,
+      "box": {
+        "x": 0.0972,
+        "y": 0.3906,
+        "w": 0.8194,
+        "h": 0.0938
+      },
+      "px": {
+        "x": 70,
+        "y": 500,
+        "w": 590,
+        "h": 120
+      },
+      "aspect": 4.9167,
+      "palette": [
+        {
+          "hex": "#f0e8de",
+          "coverage": 0.9291
+        },
+        {
+          "hex": "#171f10",
+          "coverage": 0.0325
+        },
+        {
+          "hex": "#2b381f",
+          "coverage": 0.0181
+        },
+        {
+          "hex": "#848477",
+          "coverage": 0.0106
+        },
+        {
+          "hex": "#bab8ab",
+          "coverage": 0.0096
+        }
+      ],
+      "detail": {
+        "energy": 45.6453
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 3,
+          "capHeightPx": 78.5,
+          "inkIsDark": true,
+          "allCaps": true,
+          "advance": 0.5223,
+          "advTall": null,
+          "advX": null,
+          "gap": 0.3439,
+          "xRatio": null,
+          "stemW": 0.0554,
+          "contrast": 2.0852,
+          "serif": null,
+          "densTall": null,
+          "densX": null,
+          "weight": null
+        },
+        "widthClass": "condensed",
+        "weightClass": "light",
+        "chosen": {
+          "family": "Sankofa Display",
+          "weight": 400,
+          "fontSizePx": 113,
+          "source": "index",
+          "fp": {
+            "lines": 1,
+            "glyphs": 16,
+            "capHeightPx": 79.5,
+            "inkIsDark": true,
+            "allCaps": true,
+            "advance": 0.4778,
+            "advTall": 0.4778,
+            "advX": null,
+            "gap": 0.2012,
+            "xRatio": null,
+            "stemW": 0.0437,
+            "contrast": 0.9699,
+            "serif": 9.8908,
+            "densTall": 0.2179,
+            "densX": null,
+            "weight": 0.2179
+          },
+          "stamp": "2645114dd648"
+        }
+      }
+    },
+    {
+      "id": "wedding-date",
+      "kind": "text",
+      "note": "Centered wedding date in dark green serif",
+      "grid": null,
+      "box": {
+        "x": 0.2361,
+        "y": 0.5078,
+        "w": 0.5417,
+        "h": 0.0313
+      },
+      "px": {
+        "x": 170,
+        "y": 650,
+        "w": 390,
+        "h": 40
+      },
+      "aspect": 9.75,
+      "palette": [
+        {
+          "hex": "#efe9de",
+          "coverage": 0.8803
+        },
+        {
+          "hex": "#0f110c",
+          "coverage": 0.0474
+        },
+        {
+          "hex": "#424338",
+          "coverage": 0.032
+        },
+        {
+          "hex": "#a7a8a0",
+          "coverage": 0.021
+        },
+        {
+          "hex": "#77796d",
+          "coverage": 0.0193
+        }
+      ],
+      "detail": {
+        "energy": 64.1309
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 21,
+          "capHeightPx": 17.4,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.7747,
+          "advTall": 0.7747,
+          "advX": 0.7747,
+          "gap": 0.1435,
+          "xRatio": 0.8174,
+          "stemW": 0.1572,
+          "contrast": 1.4376,
+          "serif": 0.4699,
+          "densTall": 0.4024,
+          "densX": 0.4575,
+          "weight": 0.4024
+        },
+        "widthClass": "wide",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "verse",
+      "kind": "text",
+      "note": "Centered four-line Isaiah quotation in calm dark green serif",
+      "grid": null,
+      "box": {
+        "x": 0.2153,
+        "y": 0.5766,
+        "w": 0.5694,
+        "h": 0.1
+      },
+      "px": {
+        "x": 155,
+        "y": 738,
+        "w": 410,
+        "h": 128
+      },
+      "aspect": 3.2031,
+      "palette": [
+        {
+          "hex": "#f1e9df",
+          "coverage": 0.8846
+        },
+        {
+          "hex": "#0d0d0a",
+          "coverage": 0.0386
+        },
+        {
+          "hex": "#6d6d64",
+          "coverage": 0.0263
+        },
+        {
+          "hex": "#38372f",
+          "coverage": 0.0259
+        },
+        {
+          "hex": "#b1afa8",
+          "coverage": 0.0246
+        }
+      ],
+      "detail": {
+        "energy": 55.0586
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 4,
+          "glyphs": 93,
+          "capHeightPx": 16.9,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.6139,
+          "advTall": 0.586,
+          "advX": 0.6192,
+          "gap": 0.0883,
+          "xRatio": 0.652,
+          "stemW": 0.1451,
+          "contrast": 1.4205,
+          "serif": 1.7579,
+          "densTall": 0.4313,
+          "densX": 0.4988,
+          "weight": 0.4313
+        },
+        "widthClass": "normal",
+        "weightClass": "regular"
+      }
+    },
+    {
+      "id": "citation",
+      "kind": "text",
+      "note": "Centered Isaiah 41:20 citation",
+      "grid": null,
+      "box": {
+        "x": 0.4028,
+        "y": 0.693,
+        "w": 0.1944,
+        "h": 0.0187
+      },
+      "px": {
+        "x": 290,
+        "y": 887,
+        "w": 140,
+        "h": 24
+      },
+      "aspect": 5.8333,
+      "palette": [
+        {
+          "hex": "#f0eae0",
+          "coverage": 0.8333
+        },
+        {
+          "hex": "#9d9c91",
+          "coverage": 0.086
+        },
+        {
+          "hex": "#4f4c45",
+          "coverage": 0.0403
+        },
+        {
+          "hex": "#0a0a0a",
+          "coverage": 0.0269
+        },
+        {
+          "hex": "#252518",
+          "coverage": 0.0134
+        }
+      ],
+      "detail": {
+        "energy": 39.5973
+      },
+      "medium": "semantic",
+      "plate": null,
+      "text": null,
+      "surface": {
+        "flat": true,
+        "rules": false
+      },
+      "type": {
+        "comp": {
+          "lines": 1,
+          "glyphs": 12,
+          "capHeightPx": 15,
+          "inkIsDark": true,
+          "allCaps": false,
+          "advance": 0.4678,
+          "advTall": 0.4511,
+          "advX": 0.4678,
+          "gap": 0.1337,
+          "xRatio": 0.6541,
+          "stemW": 0.1506,
+          "contrast": 1.1502,
+          "serif": 0.2528,
+          "densTall": 0.4851,
+          "densX": 0.5061,
+          "weight": 0.4851
+        },
+        "widthClass": "condensed",
+        "weightClass": "medium"
+      }
+    }
+  ],
+  "compSha256": "7caf086ed65266ab593a443e00e1aeff631f2c215258305cc353d846446f4d8c",
+  "regionsSource": {
+    "path": ".impeccable/regions.json",
+    "sha256": "3692030fcea0eba69733c1afb8e103e8a22be0500b07f18a426cddf403361769"
+  }
+}

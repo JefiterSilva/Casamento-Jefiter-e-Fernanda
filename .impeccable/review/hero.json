@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 2,
+  "stage": "hero",
+  "id": "hero",
+  "title": "Primeiro viewport",
+  "comp": {
+    "path": ".impeccable/mocks/hero-comp-01.jpg",
+    "width": 720,
+    "height": 1280
+  },
+  "components": [
+    {
+      "id": "first-viewport",
+      "name": "Primeiro viewport",
+      "medium": "HTML / CSS",
+      "note": "Hero responsivo montado com texto semântico sobre placa floral",
+      "box": { "x": 0, "y": 0, "w": 1, "h": 1 },
+      "preview": {
+        "kind": "page",
+        "path": ".impeccable/review/hero-review.html"
+      },
+      "dependencies": [
+        ".impeccable/review/hero-repro.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "tool": "build-phase",
+  "version": 2,
+  "startedAt": "2026-11-24T12:50:07.884Z",
+  "comp": ".impeccable/mocks/hero-comp-01.jpg",
+  "direction": "844257a7",
+  "breakpoint": "720x1280",
+  "artifact": "src/components/Hero.tsx",
+  "phase": "hero",
+  "phases": {
+    "comps": {
+      "status": "closed",
+      "openedAt": "2026-11-24T12:50:07.883Z",
+      "closedAt": "2026-11-24T12:53:34.968Z",
+      "attempts": 1,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "3 comps, 1 approved",
+        "approved": ".impeccable/mocks/hero-comp-01.jpg",
+        "at": "2026-11-24T12:53:34.968Z"
+      },
+      "forced": null
+    },
+    "spec": {
+      "status": "closed",
+      "openedAt": "2026-11-24T12:53:34.978Z",
+      "closedAt": "2026-11-24T12:55:18.981Z",
+      "attempts": 3,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "6 regions, 1 plates, 5 text regions measured",
+        "at": "2026-11-24T12:55:18.980Z"
+      },
+      "forced": null
+    },
+    "plates": {
+      "status": "closed",
+      "openedAt": "2026-11-24T12:55:18.981Z",
+      "closedAt": "2026-11-24T12:58:44.471Z",
+      "attempts": 2,
+      "notes": [],
+      "gate": {
+        "ok": true,
+        "reasons": [],
+        "summary": "1/1 plates",
+        "at": "2026-11-24T12:58:44.458Z"
+      },
+      "forced": null
+    },
+    "hero": {
+      "status": "open",
+      "openedAt": "2026-11-24T12:58:44.471Z",
+      "closedAt": null,
+      "attempts": 23,
+      "notes": [],
+      "gate": {
+        "ok": false,
+        "reasons": [
+          "hero overall 69.5% < 72% (structure 68%, color 87%, detail 49%)",
+          "region citation is missing (detail 5%, structure 55%): the comp shows material the build does not",
+          "region verse (text) is contradicted (structure 46%, detail added 11%): the composition of this text region differs from the comp; re-derive it from the spec box",
+          "text wedding-date: cap height 12.2px in the build, 17.4px in the comp (-30%); set font-size so the cap height renders at 17.4px",
+          "text verse: letter-spacing is wider than the comp's (gap 0.135 vs 0.088 of the cap height); set letter-spacing to close it by about 1px",
+          "text welcome: ink is #4d4c42 in the build, #0e0e0a in the comp; use the comp's colour",
+          "text wedding-date: ink is #4e4d49 in the build, #0f110c in the comp; use the comp's colour",
+          "text verse: ink is #959388 in the build, #0d0d0a in the comp; use the comp's colour",
+          "text wedding-date: it starts 74px further right than in the comp"
+        ],
+        "regionReasons": {
+          "citation": [
+            "region citation is missing (detail 5%, structure 55%): the comp shows material the build does not"
+          ],
+          "verse": [
+            "region verse (text) is contradicted (structure 46%, detail added 11%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "text verse: letter-spacing is wider than the comp's (gap 0.135 vs 0.088 of the cap height); set letter-spacing to close it by about 1px",
+            "text verse: ink is #959388 in the build, #0d0d0a in the comp; use the comp's colour"
+          ],
+          "wedding-date": [
+            "text wedding-date: cap height 12.2px in the build, 17.4px in the comp (-30%); set font-size so the cap height renders at 17.4px",
+            "text wedding-date: ink is #4e4d49 in the build, #0f110c in the comp; use the comp's colour",
+            "text wedding-date: it starts 74px further right than in the comp"
+          ],
+          "welcome": [
+            "text welcome: ink is #4d4c42 in the build, #0e0e0a in the comp; use the comp's colour"
+          ]
+        },
+        "summary": "hero 69% (drift)",
+        "score": 0.6945,
+        "verdict": "drift",
+        "report": ".impeccable/review/diff/hero/report.json",
+        "sideBySide": "D:/backup/projetos_curso/FULLSTACK/NodeJS/convite-casamento/.impeccable/review/diff/hero/side-by-side.png",
+        "worst": [
+          "citation missing 49%",
+          "verse contradicted 54%",
+          "wedding-date drift 62%"
+        ],
+        "worstIds": [
+          "citation",
+          "verse",
+          "wedding-date"
+        ],
+        "worstCrops": [
+          {
+            "id": "citation",
+            "verdict": "missing",
+            "score": {
+              "overall": 0.4864,
+              "structure": 0.5509,
+              "color": 0.6508,
+              "colorIntersection": 0.4893,
+              "paletteMatch": 0.7378,
+              "detail": 0.0547,
+              "detailRaw": 0.0547,
+              "detailAdded": 0,
+              "bands": 0.4
+            },
+            "file": ".impeccable/review/diff/hero/regions/citation.png"
+          },
+          {
+            "id": "verse",
+            "verdict": "contradicted",
+            "score": {
+              "overall": 0.5382,
+              "structure": 0.4594,
+              "color": 0.8585,
+              "colorIntersection": 0.772,
+              "paletteMatch": 0.9051,
+              "detail": 0.1953,
+              "detailRaw": 0.2526,
+              "detailAdded": 0.1146,
+              "bands": 0.6457
+            },
+            "file": ".impeccable/review/diff/hero/regions/verse.png"
+          },
+          {
+            "id": "wedding-date",
+            "verdict": "drift",
+            "score": {
+              "overall": 0.6155,
+              "structure": 0.6612,
+              "color": 0.7698,
+              "colorIntersection": 0.5959,
+              "paletteMatch": 0.8634,
+              "detail": 0.4278,
+              "detailRaw": 0.4382,
+              "detailAdded": 0.0208,
+              "bands": 0.2833
+            },
+            "file": ".impeccable/review/diff/hero/regions/wedding-date.png"
+          }
+        ],
+        "regionVerdicts": {
+          "floral-paper": "drift",
+          "welcome": "drift",
+          "couple-names": "drift",
+          "wedding-date": "drift",
+          "verse": "contradicted",
+          "citation": "missing"
+        },
+        "at": "2026-11-24T14:08:16.491Z"
+      },
+      "forced": null,
+      "records": 5,
+      "readingsSeen": {
+        "text wedding-date: ink is #e3a355 in the build, #1c2613 in the comp; use the comp's colour": 1,
+        "text verse: cap height 13.5px in the build, 21.6px in the comp (-38%); set font-size so the cap height renders at 21.6px": 2,
+        "text wedding-date: ink is #e6aa59 in the build, #1c2613 in the comp; use the comp's colour": 2,
+        "text verse: ink is #c18134 in the build, #0d0f0a in the comp; use the comp's colour": 2,
+        "text wedding-date: ink is #f4d488 in the build, #1c2613 in the comp; use the comp's colour": 2,
+        "text wedding-date: ink is #e9ac4e in the build, #1c2613 in the comp; use the comp's colour": 1,
+        "text verse: ink is #340a08 in the build, #0d0f0a in the comp; use the comp's colour": 1,
+        "text welcome: cap height 10.2px in the build, 18.7px in the comp (-45%); set font-size so the cap height renders at 18.7px": 2,
+        "text verse: 2 lines in the build, 4 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 2,
+        "text welcome: ink is #386c9a in the build, #0e0e0a in the comp; use the comp's colour": 2,
+        "text verse: ink is #083680 in the build, #0d0d0a in the comp; use the comp's colour": 2,
+        "text welcome: it starts 75px further right than in the comp": 2,
+        "text wedding-date: it starts 65px further right than in the comp": 2,
+        "text verse: 3 lines in the build, 4 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 13,
+        "text wedding-date: ink is #e8dda0 in the build, #0f110c in the comp; use the comp's colour": 2,
+        "text verse: ink is #e8d48c in the build, #0d0d0a in the comp; use the comp's colour": 1,
+        "text verse: ink is #e8e4a6 in the build, #0d0d0a in the comp; use the comp's colour": 10,
+        "text citation: ink is #5a6b4e in the build, #9d9c91 in the comp; use the comp's colour": 1,
+        "text wedding-date: ink is #3685c3 in the build, #0f110c in the comp; use the comp's colour": 9,
+        "text citation: ink is #a86e4e in the build, #9d9c91 in the comp; use the comp's colour": 1,
+        "text citation: ink is #e5d89b in the build, #9d9c91 in the comp; use the comp's colour": 1,
+        "text citation: ink is #6090b5 in the build, #9d9c91 in the comp; use the comp's colour": 5,
+        "text wedding-date: cap height 11.2px in the build, 17.4px in the comp (-36%); set font-size so the cap height renders at 17.4px": 2,
+        "text verse: letter-spacing is wider than the comp's (gap 0.137 vs 0.088 of the cap height); set letter-spacing to close it by about 1px": 1,
+        "text welcome: ink is #84827b in the build, #0e0e0a in the comp; use the comp's colour": 1,
+        "text couple-names: ink is #4b5b3e in the build, #171f10 in the comp; use the comp's colour": 1,
+        "text wedding-date: ink is #5c5b51 in the build, #0f110c in the comp; use the comp's colour": 1,
+        "text verse: ink is #aea9a1 in the build, #0d0d0a in the comp; use the comp's colour": 1,
+        "text wedding-date: it starts 75px further right than in the comp": 2,
+        "text verse: it starts 65px further right than in the comp": 1,
+        "text welcome: ink is #88847d in the build, #0e0e0a in the comp; use the comp's colour": 1,
+        "text couple-names: ink is #4d5d46 in the build, #171f10 in the comp; use the comp's colour": 1,
+        "text wedding-date: ink is #5d5d54 in the build, #0f110c in the comp; use the comp's colour": 1,
+        "text verse: ink is #44443d in the build, #0d0d0a in the comp; use the comp's colour": 1,
+        "text verse: its first line starts 24px lower than in the comp (24px vs 0px into the region box); the spacing above it is too large": 1,
+        "text verse: cap height 8.4px in the build, 16.9px in the comp (-50%); set font-size so the cap height renders at 16.9px": 1,
+        "text verse: 1 line in the build, 4 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape": 1,
+        "text couple-names: ink is #f8d68d in the build, #171f10 in the comp; use the comp's colour": 1,
+        "text wedding-date: ink is #4994cf in the build, #0f110c in the comp; use the comp's colour": 1,
+        "text verse: ink is #b8e8e8 in the build, #0d0d0a in the comp; use the comp's colour": 1,
+        "text verse: it starts 129px further right than in the comp": 1,
+        "text wedding-date: cap height 12.2px in the build, 17.4px in the comp (-30%); set font-size so the cap height renders at 17.4px": 2,
+        "text welcome: ink is #867e78 in the build, #0e0e0a in the comp; use the comp's colour": 1,
+        "text verse: ink is #949287 in the build, #0d0d0a in the comp; use the comp's colour": 1,
+        "text citation: ink is #484848 in the build, #9d9c91 in the comp; use the comp's colour": 1,
+        "text wedding-date: it starts 74px further right than in the comp": 2,
+        "text verse: letter-spacing is wider than the comp's (gap 0.135 vs 0.088 of the cap height); set letter-spacing to close it by about 1px": 1,
+        "text welcome: ink is #4d4c42 in the build, #0e0e0a in the comp; use the comp's colour": 1,
+        "text wedding-date: ink is #4e4d49 in the build, #0f110c in the comp; use the comp's colour": 1,
+        "text verse: ink is #959388 in the build, #0d0d0a in the comp; use the comp's colour": 1
+      },
+      "history": [
+        {
+          "at": "2026-11-24T13:41:42.845Z",
+          "score": 0.7153,
+          "worstIds": [
+            "citation"
+          ],
+          "blockingReasons": [
+            "hero overall 71.5% < 72% (structure 70%, color 75%, detail 53%)",
+            "region citation (text) is contradicted (structure 48%, detail added 7%): the composition of this text region differs from the comp; re-derive it from the spec box"
+          ],
+          "regionVerdicts": {
+            "floral-paper": "drift",
+            "welcome": "drift",
+            "couple-names": "drift",
+            "wedding-date": "drift",
+            "verse": "drift",
+            "citation": "contradicted"
+          },
+          "artifactHash": "e2082a3c35f7"
+        },
+        {
+          "at": "2026-11-24T13:42:29.035Z",
+          "score": 0.6918,
+          "worstIds": [
+            "citation",
+            "verse",
+            "couple-names"
+          ],
+          "blockingReasons": [
+            "hero overall 69.2% < 72% (structure 69%, color 87%, detail 46%)",
+            "region verse (text) is contradicted (structure 43%, detail added 11%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "region citation (text) is contradicted (structure 42%, detail added 13%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "text wedding-date: cap height 11.2px in the build, 17.4px in the comp (-36%); set font-size so the cap height renders at 17.4px",
+            "text verse: letter-spacing is wider than the comp's (gap 0.137 vs 0.088 of the cap height); set letter-spacing to close it by about 1px",
+            "text welcome: ink is #84827b in the build, #0e0e0a in the comp; use the comp's colour",
+            "text couple-names: ink is #4b5b3e in the build, #171f10 in the comp; use the comp's colour",
+            "text wedding-date: ink is #5c5b51 in the build, #0f110c in the comp; use the comp's colour",
+            "text verse: ink is #aea9a1 in the build, #0d0d0a in the comp; use the comp's colour",
+            "text wedding-date: it starts 75px further right than in the comp",
+            "text verse: it starts 65px further right than in the comp"
+          ],
+          "regionVerdicts": {
+            "floral-paper": "drift",
+            "welcome": "drift",
+            "couple-names": "drift",
+            "wedding-date": "drift",
+            "verse": "contradicted",
+            "citation": "contradicted"
+          },
+          "artifactHash": "c9fdfe568778"
+        },
+        {
+          "at": "2026-11-24T13:43:14.298Z",
+          "score": 0.6958,
+          "worstIds": [
+            "citation",
+            "verse",
+            "couple-names"
+          ],
+          "blockingReasons": [
+            "hero overall 69.6% < 72% (structure 68%, color 86%, detail 46%)",
+            "region citation is missing (detail 5%, structure 55%): the comp shows material the build does not",
+            "region verse (text) is contradicted (structure 46%, detail added 11%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "text wedding-date: cap height 11.2px in the build, 17.4px in the comp (-36%); set font-size so the cap height renders at 17.4px",
+            "text welcome: ink is #88847d in the build, #0e0e0a in the comp; use the comp's colour",
+            "text couple-names: ink is #4d5d46 in the build, #171f10 in the comp; use the comp's colour",
+            "text wedding-date: ink is #5d5d54 in the build, #0f110c in the comp; use the comp's colour",
+            "text verse: ink is #44443d in the build, #0d0d0a in the comp; use the comp's colour",
+            "text wedding-date: it starts 75px further right than in the comp",
+            "text verse: its first line starts 24px lower than in the comp (24px vs 0px into the region box); the spacing above it is too large"
+          ],
+          "regionVerdicts": {
+            "floral-paper": "drift",
+            "welcome": "drift",
+            "couple-names": "drift",
+            "wedding-date": "drift",
+            "verse": "contradicted",
+            "citation": "missing"
+          },
+          "artifactHash": "2316853d8420"
+        },
+        {
+          "at": "2026-11-24T13:59:22.047Z",
+          "score": 0.7199,
+          "worstIds": [
+            "verse",
+            "wedding-date",
+            "citation"
+          ],
+          "blockingReasons": [
+            "hero overall 72.0% < 72% (structure 79%, color 87%, detail 52%)",
+            "region welcome is missing (detail 5%, structure 76%): the comp shows material the build does not",
+            "region couple-names is missing (detail 10%, structure 52%): the comp shows material the build does not",
+            "region verse is missing (detail 6%, structure 46%): the comp shows material the build does not",
+            "region citation is missing (detail 5%, structure 55%): the comp shows material the build does not",
+            "text verse: cap height 8.4px in the build, 16.9px in the comp (-50%); set font-size so the cap height renders at 16.9px",
+            "text verse: 1 line in the build, 4 in the comp; the measure (max-width, font-size, letter-spacing) wraps it differently, so the block is a different shape",
+            "text couple-names: ink is #f8d68d in the build, #171f10 in the comp; use the comp's colour",
+            "text wedding-date: ink is #4994cf in the build, #0f110c in the comp; use the comp's colour",
+            "text verse: ink is #b8e8e8 in the build, #0d0d0a in the comp; use the comp's colour",
+            "text verse: it starts 129px further right than in the comp"
+          ],
+          "regionVerdicts": {
+            "floral-paper": "drift",
+            "welcome": "missing",
+            "couple-names": "missing",
+            "wedding-date": "drift",
+            "verse": "missing",
+            "citation": "missing"
+          },
+          "artifactHash": "2316853d8420"
+        },
+        {
+          "at": "2026-11-24T14:07:16.106Z",
+          "score": 0.7175,
+          "worstIds": [
+            "citation",
+            "verse",
+            "wedding-date"
+          ],
+          "blockingReasons": [
+            "hero overall 71.8% < 72% (structure 68%, color 86%, detail 48%)",
+            "region citation is missing (detail 5%, structure 55%): the comp shows material the build does not",
+            "region verse (text) is contradicted (structure 41%, detail added 6%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "text wedding-date: cap height 12.2px in the build, 17.4px in the comp (-30%); set font-size so the cap height renders at 17.4px",
+            "text welcome: ink is #867e78 in the build, #0e0e0a in the comp; use the comp's colour",
+            "text verse: ink is #949287 in the build, #0d0d0a in the comp; use the comp's colour",
+            "text citation: ink is #484848 in the build, #9d9c91 in the comp; use the comp's colour",
+            "text wedding-date: it starts 74px further right than in the comp"
+          ],
+          "regionVerdicts": {
+            "floral-paper": "drift",
+            "welcome": "drift",
+            "couple-names": "drift",
+            "wedding-date": "drift",
+            "verse": "contradicted",
+            "citation": "missing"
+          },
+          "artifactHash": "41b98b409795"
+        },
+        {
+          "at": "2026-11-24T14:08:16.546Z",
+          "score": 0.6945,
+          "worstIds": [
+            "citation",
+            "verse",
+            "wedding-date"
+          ],
+          "blockingReasons": [
+            "hero overall 69.5% < 72% (structure 68%, color 87%, detail 49%)",
+            "region citation is missing (detail 5%, structure 55%): the comp shows material the build does not",
+            "region verse (text) is contradicted (structure 46%, detail added 11%): the composition of this text region differs from the comp; re-derive it from the spec box",
+            "text wedding-date: cap height 12.2px in the build, 17.4px in the comp (-30%); set font-size so the cap height renders at 17.4px",
+            "text verse: letter-spacing is wider than the comp's (gap 0.135 vs 0.088 of the cap height); set letter-spacing to close it by about 1px",
+            "text welcome: ink is #4d4c42 in the build, #0e0e0a in the comp; use the comp's colour",
+            "text wedding-date: ink is #4e4d49 in the build, #0f110c in the comp; use the comp's colour",
+            "text verse: ink is #959388 in the build, #0d0d0a in the comp; use the comp's colour",
+            "text wedding-date: it starts 74px further right than in the comp"
+          ],
+          "regionVerdicts": {
+            "floral-paper": "drift",
+            "welcome": "drift",
+            "couple-names": "drift",
+            "wedding-date": "drift",
+            "verse": "contradicted",
+            "citation": "missing"
+          },
+          "artifactHash": "0fcdff0fbdfa"
+        }
+      ]
+    },
+    "sections": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "motion": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "responsive": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    },
+    "review": {
+      "status": "pending",
+      "openedAt": null,
+      "closedAt": null,
+      "attempts": 0,
+      "notes": [],
+      "gate": null,
+      "forced": null
+    }
+  },
+  "finish": null,
+  "plates": {
+    "floral-paper": {
+      "id": "floral-paper",
+      "file": "assets/plates/floral-paper.png",
+      "status": "ok",
+      "assetHash": "3f9f373d29a26b463dead556aaf3cf86f2cc6ac5630c430e39d84ad25510f35d",
+      "regionHash": "b3fec697f19bbe32b96fc4468e3317c5662c8b07fbe3a3fc3229830f1ed090fd",
+      "referenceHash": "465409d4096231939c8db63b9138fd406f863a09ef10705e7a7eb53274c686fc",
+      "reference": {
+        "policy": "plate-reference-v2",
+        "excludedPixels": 159160,
+        "totalPixels": 921600,
+        "remainingPixels": 762440,
+        "excludedFraction": 0.17269965277777777,
+        "fullyExcluded": false,
+        "regions": [
+          {
+            "id": "welcome",
+            "kind": "text",
+            "cropPx": {
+              "x": 125,
+              "y": 432,
+              "w": 470,
+              "h": 36
+            },
+            "pixels": 16920
+          },
+          {
+            "id": "couple-names",
+            "kind": "text",
+            "cropPx": {
+              "x": 70,
+              "y": 500,
+              "w": 590,
+              "h": 120
+            },
+            "pixels": 70800
+          },
+          {
+            "id": "wedding-date",
+            "kind": "text",
+            "cropPx": {
+              "x": 170,
+              "y": 650,
+              "w": 390,
+              "h": 40
+            },
+            "pixels": 15600
+          },
+          {
+            "id": "verse",
+            "kind": "text",
+            "cropPx": {
+              "x": 155,
+              "y": 738,
+              "w": 410,
+              "h": 128
+            },
+            "pixels": 52480
+          },
+          {
+            "id": "citation",
+            "kind": "text",
+            "cropPx": {
+              "x": 290,
+              "y": 887,
+              "w": 140,
+              "h": 24
+            },
+            "pixels": 3360
+          }
+        ],
+        "ignoredContainers": []
+      },
+      "compHash": "9e7038e1680313cc22d69b54d957043f5213d45a151323c16d3d1523d58e264a",
+      "size": "1080x1920",
+      "score": 0.695
+    }
+  }
+}

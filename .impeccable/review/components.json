@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "stage": "components",
+  "id": "components",
+  "title": "Plan and asset review · src/components/Hero.tsx",
+  "comp": {
+    "path": ".impeccable/mocks/hero-comp-01.jpg",
+    "width": 720,
+    "height": 1280
+  },
+  "specSha256": "ecd9ec9fcc826fb22e3714b932feac8e1b9deb602b691fc307fb1fb57377fc57",
+  "components": [
+    {
+      "id": "floral-paper",
+      "name": "Floral paper",
+      "kind": "image",
+      "role": "asset",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1,
+        "h": 1
+      },
+      "note": "Warm ivory paper background with photorealistic white calla lilies, gypsophila and fine muted-gold corner rays",
+      "medium": "raster",
+      "preview": {
+        "kind": "image",
+        "path": "assets/plates/floral-paper.png"
+      },
+      "dependencies": []
+    }
+  ],
+  "codeRegions": [
+    {
+      "id": "welcome",
+      "name": "Welcome",
+      "kind": "text",
+      "box": {
+        "x": 0.1639,
+        "y": 0.2641,
+        "w": 0.6778,
+        "h": 0.0297
+      },
+      "note": "Centered welcome sentence in dark green readable serif"
+    },
+    {
+      "id": "couple-names",
+      "name": "Couple names",
+      "kind": "text",
+      "box": {
+        "x": 0.0944,
+        "y": 0.3109,
+        "w": 0.8139,
+        "h": 0.0797
+      },
+      "note": "Large centered Jefiter & Fernanda in expressive dark green calligraphy"
+    },
+    {
+      "id": "wedding-date",
+      "name": "Wedding date",
+      "kind": "text",
+      "box": {
+        "x": 0.2306,
+        "y": 0.4031,
+        "w": 0.55,
+        "h": 0.0297
+      },
+      "note": "Centered wedding date in dark green serif"
+    },
+    {
+      "id": "verse",
+      "name": "Verse",
+      "kind": "text",
+      "box": {
+        "x": 0.2167,
+        "y": 0.4602,
+        "w": 0.5667,
+        "h": 0.0859
+      },
+      "note": "Centered four-line Isaiah quotation in calm dark green serif"
+    },
+    {
+      "id": "citation",
+      "name": "Citation",
+      "kind": "text",
+      "box": {
+        "x": 0.3972,
+        "y": 0.5516,
+        "w": 0.2083,
+        "h": 0.0187
+      },
+      "note": "Centered Isaiah 41:20 citation"
+    }
+  ]
+}

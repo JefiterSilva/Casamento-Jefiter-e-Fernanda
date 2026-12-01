@@ -1,0 +1,41 @@
+{
+  "regions": [
+    {
+      "id": "floral-paper",
+      "kind": "image",
+      "pixelBox": { "x": 0, "y": 0, "w": 720, "h": 1280 },
+      "bleed": true,
+      "note": "Warm ivory paper background with photorealistic white calla lilies, gypsophila and fine muted-gold corner rays"
+    },
+    {
+      "id": "welcome",
+      "kind": "text",
+      "pixelBox": { "x": 125, "y": 432, "w": 470, "h": 36 },
+      "note": "Centered welcome sentence in dark green readable serif"
+    },
+    {
+      "id": "couple-names",
+      "kind": "text",
+      "pixelBox": { "x": 70, "y": 500, "w": 590, "h": 120 },
+      "note": "Large centered Jefiter & Fernanda in expressive dark green calligraphy"
+    },
+    {
+      "id": "wedding-date",
+      "kind": "text",
+      "pixelBox": { "x": 170, "y": 650, "w": 390, "h": 40 },
+      "note": "Centered wedding date in dark green serif"
+    },
+    {
+      "id": "verse",
+      "kind": "text",
+      "pixelBox": { "x": 155, "y": 738, "w": 410, "h": 128 },
+      "note": "Centered four-line Isaiah quotation in calm dark green serif"
+    },
+    {
+      "id": "citation",
+      "kind": "text",
+      "pixelBox": { "x": 290, "y": 887, "w": 140, "h": 24 },
+      "note": "Centered Isaiah 41:20 citation"
+    }
+  ]
+}

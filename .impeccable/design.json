@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-25T19:05:00.000Z",
+  "title": "Design System: Convite Jefiter e Fernanda",
+  "extensions": {
+    "colorMeta": {
+      "cream": {
+        "role": "neutral",
+        "displayName": "Cotton Cream",
+        "canonical": "#f4efe8",
+        "tonalRamp": [
+          "oklch(0.18 0.012 85)",
+          "oklch(0.28 0.012 85)",
+          "oklch(0.40 0.012 85)",
+          "oklch(0.52 0.012 85)",
+          "oklch(0.64 0.012 85)",
+          "oklch(0.76 0.012 85)",
+          "oklch(0.86 0.012 85)",
+          "oklch(0.95 0.012 85)"
+        ]
+      },
+      "sand": {
+        "role": "neutral",
+        "displayName": "Pressed Sand",
+        "canonical": "#e3d9cb",
+        "tonalRamp": [
+          "oklch(0.22 0.022 80)",
+          "oklch(0.32 0.022 80)",
+          "oklch(0.44 0.022 80)",
+          "oklch(0.56 0.022 80)",
+          "oklch(0.68 0.022 80)",
+          "oklch(0.78 0.022 80)",
+          "oklch(0.88 0.022 80)",
+          "oklch(0.95 0.018 80)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Walnut Ink",
+        "canonical": "#2c2824",
+        "tonalRamp": [
+          "oklch(0.16 0.010 75)",
+          "oklch(0.28 0.010 75)",
+          "oklch(0.38 0.010 75)",
+          "oklch(0.50 0.010 75)",
+          "oklch(0.62 0.010 75)",
+          "oklch(0.74 0.010 75)",
+          "oklch(0.86 0.010 75)",
+          "oklch(0.95 0.008 75)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Warm Muted",
+        "canonical": "#5e564e",
+        "tonalRamp": [
+          "oklch(0.18 0.016 72)",
+          "oklch(0.28 0.016 72)",
+          "oklch(0.38 0.016 72)",
+          "oklch(0.45 0.016 72)",
+          "oklch(0.58 0.016 72)",
+          "oklch(0.70 0.014 72)",
+          "oklch(0.82 0.012 72)",
+          "oklch(0.94 0.010 72)"
+        ]
+      },
+      "sage": {
+        "role": "secondary",
+        "displayName": "Leaf Sage",
+        "canonical": "#7d8e77",
+        "tonalRamp": [
+          "oklch(0.20 0.038 142)",
+          "oklch(0.32 0.038 142)",
+          "oklch(0.44 0.038 142)",
+          "oklch(0.54 0.038 142)",
+          "oklch(0.62 0.038 142)",
+          "oklch(0.72 0.032 142)",
+          "oklch(0.84 0.024 142)",
+          "oklch(0.94 0.016 142)"
+        ]
+      },
+      "sage-deep": {
+        "role": "primary",
+        "displayName": "Sage Deep",
+        "canonical": "#4f5d4a",
+        "tonalRamp": [
+          "oklch(0.18 0.032 140)",
+          "oklch(0.28 0.032 140)",
+          "oklch(0.36 0.032 140)",
+          "oklch(0.45 0.032 140)",
+          "oklch(0.56 0.032 140)",
+          "oklch(0.68 0.026 140)",
+          "oklch(0.80 0.020 140)",
+          "oklch(0.93 0.014 140)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Couple's voice: RSVP heading, footer names, mobile monogram. Hero names use a larger clamp of the same family."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Information chapter titles in Cormorant."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Venue name, timeline events, and phone numerals."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading copy in Outfit on muted."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase tracked sage-deep section labels and navigation."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "reveal",
+        "value": "opacity 700ms ease, transform 700ms ease",
+        "purpose": "Below-fold chapters enter from 1.25rem down; disabled when motion is reduced."
+      },
+      {
+        "name": "hero-entrance",
+        "value": "1100ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Hero copy fade and rise; floral plate uses 1500ms of the same ease."
+      },
+      {
+        "name": "timeline-reel",
+        "value": "720ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Digit reels and rail fill as the cronograma enters."
+      },
+      {
+        "name": "color-state",
+        "value": "background-color 150ms ease, color 150ms ease",
+        "purpose": "Button hover and focus color shifts only; no translate."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Filled ink pill for a primary action sitting beside a second control.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Google Maps</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; height: 48px; padding: 0 20px; border: none; border-radius: 9999px; background: var(--color-ink); color: var(--color-cream); font-family: var(--font-sans), sans-serif; font-size: 0.875rem; line-height: 1; cursor: pointer; transition: background-color 150ms ease, color 150ms ease; } .ds-btn-primary:hover { background: color-mix(in srgb, var(--color-ink) 85%, transparent); } .ds-btn-primary:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }"
+    },
+    {
+      "name": "Outline Pill Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Hairline ink pill for the secondary action in a pair.",
+      "html": "<button class=\"ds-btn-outline\" type=\"button\">Waze</button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; justify-content: center; height: 48px; padding: 0 20px; border: 1px solid color-mix(in srgb, var(--color-ink) 20%, transparent); border-radius: 9999px; background: transparent; color: var(--color-ink); font-family: var(--font-sans), sans-serif; font-size: 0.875rem; line-height: 1; cursor: pointer; transition: background-color 150ms ease, color 150ms ease; } .ds-btn-outline:hover { background: var(--color-cream); } .ds-btn-outline:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }"
+    },
+    {
+      "name": "Letter Button",
+      "kind": "button",
+      "refersTo": "button-letter",
+      "description": "Sharp full-width outline that inverts to ink; the solitary stationery gesture.",
+      "html": "<a class=\"ds-btn-letter\" href=\"#\">Confirmar presença</a>",
+      "css": ".ds-btn-letter { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; height: 48px; width: 100%; padding: 0 24px; border: 1px solid var(--color-ink); border-radius: 0; background: transparent; color: var(--color-ink); font-family: var(--font-sans), sans-serif; font-size: 0.875rem; letter-spacing: 0.06em; line-height: 1; text-decoration: none; transition: background-color 150ms ease, color 150ms ease; } .ds-btn-letter:hover { background: var(--color-ink); color: var(--color-cream); } .ds-btn-letter:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }"
+    },
+    {
+      "name": "Site Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Sticky cream header with tracked sage-deep uppercase links.",
+      "html": "<header class=\"ds-header\"><nav class=\"ds-nav\" aria-label=\"Secções do convite\"><ul><li><a href=\"#inicio\">Início</a></li><li><a href=\"#local\">Local</a></li><li><a href=\"#cronograma\">Cronograma</a></li><li><a href=\"#presente\">Presente</a></li><li><a href=\"#presenca\">Presença</a></li></ul></nav></header>",
+      "css": ".ds-header { border-bottom: 1px solid color-mix(in srgb, var(--color-ink) 10%, transparent); background: color-mix(in srgb, var(--color-cream) 90%, transparent); } .ds-nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.25rem 1.5rem; margin: 0; padding: 12px 16px; list-style: none; } .ds-nav a { display: inline-block; padding: 4px 0; color: var(--color-sage-deep); font-family: var(--font-sans), sans-serif; font-size: 0.7rem; letter-spacing: 0.16em; text-decoration: none; text-transform: uppercase; transition: color 150ms ease; } .ds-nav a:hover, .ds-nav a:focus-visible { color: var(--color-ink); outline: none; }"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "refersTo": "section-label",
+      "description": "Tracked sage-deep label over a Cormorant ink headline for information chapters.",
+      "html": "<div class=\"ds-section-heading\"><p class=\"ds-section-label\">O local</p><h2 class=\"ds-section-title\">Centro Domus</h2></div>",
+      "css": ".ds-section-heading { max-width: 36rem; } .ds-section-label { margin: 0; color: var(--color-sage-deep); font-family: var(--font-sans), sans-serif; font-size: 0.7rem; letter-spacing: 0.28em; text-transform: uppercase; } .ds-section-title { margin: 12px 0 0; color: var(--color-ink); font-family: var(--font-serif), Georgia, serif; font-size: clamp(2.25rem, 4vw, 3.75rem); font-weight: 400; line-height: 1.15; }"
+    },
+    {
+      "name": "Phone Display",
+      "kind": "custom",
+      "refersTo": "phone-display",
+      "description": "Cormorant ink numerals for the shared contact number.",
+      "html": "<div class=\"ds-phone-block\"><p class=\"ds-phone-caption\">MB WAY</p><p class=\"ds-phone\">910 330 646</p></div>",
+      "css": ".ds-phone-block { text-align: center; } .ds-phone-caption { margin: 0; color: var(--color-sage-deep); font-family: var(--font-sans), sans-serif; font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; } .ds-phone { margin: 8px 0 0; color: var(--color-ink); font-family: var(--font-serif), Georgia, serif; font-size: 2.25rem; font-weight: 400; letter-spacing: 0.025em; line-height: 1.2; }"
+    },
+    {
+      "name": "Timeline Node",
+      "kind": "custom",
+      "refersTo": "timeline-node",
+      "description": "Cream disc with a sage ring on the cronograma rail.",
+      "html": "<span class=\"ds-timeline-node\" aria-hidden=\"true\"></span>",
+      "css": ".ds-timeline-node { display: inline-flex; width: 40px; height: 40px; border-radius: 9999px; background: var(--color-cream); box-shadow: 0 0 0 1px color-mix(in srgb, var(--color-sage) 70%, transparent); }"
+    },
+    {
+      "name": "QR Plate",
+      "kind": "card",
+      "refersTo": "qr-plate",
+      "description": "Cream inset plate holding the MB WAY code; no stroke and no radius.",
+      "html": "<div class=\"ds-qr-plate\" aria-label=\"Código QR para MB WAY\"><span class=\"ds-qr-module\"></span></div>",
+      "css": ".ds-qr-plate { display: inline-flex; align-items: center; justify-content: center; width: 204px; height: 204px; padding: 12px; background: var(--color-cream); } .ds-qr-module { width: 180px; height: 180px; background: repeating-conic-gradient(var(--color-ink) 0 25%, var(--color-cream) 0 50%) 0 0 / 12px 12px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Papelaria Botânica",
+    "overview": "The invitation reads as a printed suite laid on cotton paper, not as a product website. Warm ivory and sand hold the page; deep sage speaks in calligraphy and small labels; ink does the work of type and of the rare filled action. Floral plates live only in the opening viewport, as physical paper, never as a repeating chrome motif.\n\nDensity stays generous. Sections breathe with large vertical padding and a single reading column. Information chapters (local, cronograma, dress code) open with a tracked sage label and a Cormorant title. Intimate address — the couple’s names, the RSVP plea, the footer — speaks in Great Vibes. The system is romantic and restrained: decoration never competes with who, when, and where.",
+    "keyCharacteristics": [
+      "Warm cream and sand paper, not white UI chrome",
+      "Great Vibes for the couple’s voice; Cormorant for titles; Outfit for body",
+      "Sage as voice and hairline, never as a large fill",
+      "Sharp picture frames and full-pill actions; no in-between radii",
+      "Flat surfaces; depth from tone, grain, and a single paper veil"
+    ],
+    "rules": [
+      {
+        "name": "The Sage Voice Rule",
+        "body": "Sage-deep colors type and marks. It does not fill hero blocks, buttons, or banners. Its rarity on the paper is the point.",
+        "section": "colors"
+      },
+      {
+        "name": "The Script Address Rule",
+        "body": "Great Vibes is reserved for the couple speaking: names, the presence request, the closing. Chapter titles stay in Cormorant. Outfit never titles a section.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Paper Rule",
+        "body": "No drop shadows on sections, buttons, or photographs. Tone, grain, and the hero veil do the work.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Two Silhouettes Rule",
+        "body": "Sharp or fully round. Do not introduce 4–16px corner radii on cards, buttons, or images.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do inherit cream, sand, ink, muted, sage, and sage-deep from the theme tokens.",
+      "Do alternate sand and cream chapters, and keep intimate columns centered.",
+      "Do use Great Vibes only as the couple’s address, Cormorant for titles and numerals, Outfit for body.",
+      "Do keep actions 48px tall, either a pill pair or one sharp full-width letter button.",
+      "Do honor prefers-reduced-motion: reveals, hero entrance, and timeline reels become static."
+    ],
+    "donts": [
+      "Don't title sections in Outfit or in a fourth type family.",
+      "Don't fill large regions with sage or sage-deep.",
+      "Don't add drop shadows or mid-range corner radii.",
+      "Don't treat gold, olive dress swatches, or hero-only hexes as UI tokens — they are content or local hero paint.",
+      "Don't place floral ornament into the reading column or repeat the hero plate as section chrome."
+    ]
+  }
+}

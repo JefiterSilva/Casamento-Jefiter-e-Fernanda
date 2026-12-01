@@ -1,0 +1,288 @@
+{
+  "tool": "comp-diff",
+  "version": 1,
+  "createdAt": "2026-11-24T14:08:14.728Z",
+  "label": "hero",
+  "comp": ".impeccable/mocks/hero-comp-01.jpg",
+  "build": ".impeccable/review/hero-repro.png",
+  "spec": ".impeccable/build/spec.json",
+  "compSize": "720x1280",
+  "buildSize": "720x1280",
+  "align": "top",
+  "overall": 0.6945,
+  "verdict": "drift",
+  "scores": {
+    "overall": 0.6945,
+    "structure": 0.6827,
+    "color": 0.8656,
+    "colorIntersection": 0.7656,
+    "paletteMatch": 0.9195,
+    "detail": 0.4868,
+    "detailRaw": 0.4868,
+    "detailAdded": 0,
+    "bands": 0.7833
+  },
+  "palette": {
+    "comp": [
+      {
+        "hex": "#eee7db",
+        "coverage": 0.7604
+      },
+      {
+        "hex": "#cdbea6",
+        "coverage": 0.174
+      },
+      {
+        "hex": "#a99570",
+        "coverage": 0.0491
+      },
+      {
+        "hex": "#786440",
+        "coverage": 0.0068
+      },
+      {
+        "hex": "#0e100a",
+        "coverage": 0.0062
+      },
+      {
+        "hex": "#44450e",
+        "coverage": 0.0035
+      }
+    ],
+    "build": [
+      {
+        "hex": "#efe5dc",
+        "coverage": 0.8938
+      },
+      {
+        "hex": "#cdbea3",
+        "coverage": 0.0828
+      },
+      {
+        "hex": "#a39578",
+        "coverage": 0.0147
+      },
+      {
+        "hex": "#3e4827",
+        "coverage": 0.0082
+      },
+      {
+        "hex": "#181818",
+        "coverage": 0.0005
+      }
+    ]
+  },
+  "regions": [
+    {
+      "id": "floral-paper",
+      "x": 0,
+      "y": 0,
+      "w": 1,
+      "h": 1,
+      "kind": "image",
+      "score": {
+        "overall": 0.6236,
+        "structure": 0.6726,
+        "color": 0.862,
+        "colorIntersection": 0.7443,
+        "paletteMatch": 0.9254,
+        "detail": 0.4836,
+        "detailRaw": 0.4888,
+        "detailAdded": 0.0104,
+        "bands": 0.825
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 0,
+          "y": 0,
+          "w": 720,
+          "h": 1280
+        },
+        "build": {
+          "x": 28,
+          "y": 28,
+          "w": 692,
+          "h": 1252
+        }
+      }
+    },
+    {
+      "id": "welcome",
+      "x": 0.1736,
+      "y": 0.3375,
+      "w": 0.6528,
+      "h": 0.0281,
+      "kind": "text",
+      "score": {
+        "overall": 0.6166,
+        "structure": 0.7054,
+        "color": 0.8089,
+        "colorIntersection": 0.6931,
+        "paletteMatch": 0.8713,
+        "detail": 0.1442,
+        "detailRaw": 0.264,
+        "detailAdded": 0.2396,
+        "bands": 0.4
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 19,
+          "y": 1,
+          "w": 451,
+          "h": 26
+        },
+        "build": {
+          "x": 67,
+          "y": 11,
+          "w": 392,
+          "h": 25
+        }
+      }
+    },
+    {
+      "id": "couple-names",
+      "x": 0.0972,
+      "y": 0.3906,
+      "w": 0.8194,
+      "h": 0.0938,
+      "kind": "text",
+      "score": {
+        "overall": 0.5315,
+        "structure": 0.5231,
+        "color": 0.7919,
+        "colorIntersection": 0.702,
+        "paletteMatch": 0.8404,
+        "detail": 0.4801,
+        "detailRaw": 0.553,
+        "detailAdded": 0.1458,
+        "bands": 0
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 13,
+          "y": 0,
+          "w": 550,
+          "h": 116
+        },
+        "build": {
+          "x": 50,
+          "y": 0,
+          "w": 540,
+          "h": 116
+        }
+      }
+    },
+    {
+      "id": "wedding-date",
+      "x": 0.2361,
+      "y": 0.5078,
+      "w": 0.5417,
+      "h": 0.0313,
+      "kind": "text",
+      "score": {
+        "overall": 0.6155,
+        "structure": 0.6612,
+        "color": 0.7698,
+        "colorIntersection": 0.5959,
+        "paletteMatch": 0.8634,
+        "detail": 0.4278,
+        "detailRaw": 0.4382,
+        "detailAdded": 0.0208,
+        "bands": 0.2833
+      },
+      "verdict": "drift",
+      "inkBox": {
+        "comp": {
+          "x": 7,
+          "y": 0,
+          "w": 375,
+          "h": 24
+        },
+        "build": {
+          "x": 81,
+          "y": 0,
+          "w": 284,
+          "h": 19
+        }
+      }
+    },
+    {
+      "id": "verse",
+      "x": 0.2153,
+      "y": 0.5766,
+      "w": 0.5694,
+      "h": 0.1,
+      "kind": "text",
+      "score": {
+        "overall": 0.5382,
+        "structure": 0.4594,
+        "color": 0.8585,
+        "colorIntersection": 0.772,
+        "paletteMatch": 0.9051,
+        "detail": 0.1953,
+        "detailRaw": 0.2526,
+        "detailAdded": 0.1146,
+        "bands": 0.6457
+      },
+      "verdict": "contradicted",
+      "inkBox": {
+        "comp": {
+          "x": 46,
+          "y": 0,
+          "w": 329,
+          "h": 119
+        },
+        "build": {
+          "x": 51,
+          "y": 0,
+          "w": 320,
+          "h": 126
+        }
+      }
+    },
+    {
+      "id": "citation",
+      "x": 0.4028,
+      "y": 0.693,
+      "w": 0.1944,
+      "h": 0.0187,
+      "kind": "text",
+      "score": {
+        "overall": 0.4864,
+        "structure": 0.5509,
+        "color": 0.6508,
+        "colorIntersection": 0.4893,
+        "paletteMatch": 0.7378,
+        "detail": 0.0547,
+        "detailRaw": 0.0547,
+        "detailAdded": 0,
+        "bands": 0.4
+      },
+      "verdict": "missing",
+      "inkBox": {
+        "comp": {
+          "x": 22,
+          "y": 3,
+          "w": 117,
+          "h": 16
+        },
+        "build": null
+      }
+    }
+  ],
+  "files": {
+    "sideBySide": "D:/backup/projetos_curso/FULLSTACK/NodeJS/convite-casamento/.impeccable/review/diff/hero/side-by-side.png",
+    "heatmap": "D:/backup/projetos_curso/FULLSTACK/NodeJS/convite-casamento/.impeccable/review/diff/hero/heatmap.png",
+    "regionFiles": [
+      "D:/backup/projetos_curso/FULLSTACK/NodeJS/convite-casamento/.impeccable/review/diff/hero/regions/floral-paper.png",
+      "D:/backup/projetos_curso/FULLSTACK/NodeJS/convite-casamento/.impeccable/review/diff/hero/regions/welcome.png",
+      "D:/backup/projetos_curso/FULLSTACK/NodeJS/convite-casamento/.impeccable/review/diff/hero/regions/couple-names.png",
+      "D:/backup/projetos_curso/FULLSTACK/NodeJS/convite-casamento/.impeccable/review/diff/hero/regions/wedding-date.png",
+      "D:/backup/projetos_curso/FULLSTACK/NodeJS/convite-casamento/.impeccable/review/diff/hero/regions/verse.png",
+      "D:/backup/projetos_curso/FULLSTACK/NodeJS/convite-casamento/.impeccable/review/diff/hero/regions/citation.png"
+    ]
+  }
+}
