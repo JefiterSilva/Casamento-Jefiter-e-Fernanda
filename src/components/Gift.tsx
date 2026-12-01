@@ -1,6 +1,5 @@
 import type { WeddingContent } from "@/content/types";
 import { CopyPhone } from "./CopyPhone";
-import { GiftQr } from "./GiftQr";
 import { Reveal } from "./Reveal";
 import { CopyNib } from "./CopyNib";
 
